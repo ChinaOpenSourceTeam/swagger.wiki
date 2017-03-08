@@ -10,13 +10,13 @@
   
 > 返回数据
 
-`{  
+{  
 	“code”: 1000 ， //返回码  
 	“result”： {  
 		“userKey”: ”xxxxxxxxxx”, //用户在UPM里面唯一序列号  
 		“token”: ”xxxxxxxx”, //注册之后立即登录的token  
 		“exireTime”: 11 //token过期时间  
 	}  
-}`
+}
 
 
