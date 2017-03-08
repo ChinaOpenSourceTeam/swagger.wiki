@@ -5,9 +5,18 @@
 
 | 参数名        | 参数类型         | 是否必须     |备注         |
 | ------------- |----------------  | ----------- |----------- |
-| col 3 is      | right-aligned    | $1600       |            |
-| col 3 is      | right-aligned    | $1600       |            |
-| col 3 is      | right-aligned    | $1600       |            |
+| 用户名        | string          | 是       |            |
+| 密码          |  string         | 是       |            |
+  
+> 返回数据
+
+`{
+	“code”: 1000 ， //返回码
+	“result”： {
+		“userKey”: ”xxxxxxxxxx”, //用户在UPM里面唯一序列号
+		“token”: ”xxxxxxxx”, //注册之后立即登录的token
+		“exireTime”: 11 //token过期时间
+	}
+}`
 
 
-`function abc(){}`
